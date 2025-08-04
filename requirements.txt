@@ -1,0 +1,21 @@
+# Next.js and React dependencies
+next>=14.0.0
+react>=18.0.0
+react-dom>=18.0.0
+
+# TypeScript
+typescript>=5.0.0
+@types/node>=20.0.0
+@types/react>=18.0.0
+@types/react-dom>=18.0.0
+
+# Astronomical calculations
+suncalc>=1.9.0
+
+# Development dependencies
+@types/suncalc>=1.9.0
+eslint>=8.0.0
+eslint-config-next>=14.0.0
+
+# Optional: Additional utilities
+date-fns>=2.30.0 
